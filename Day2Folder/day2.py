@@ -12,7 +12,7 @@ for count in range(500):
 # Task 2:
 
 # do a cheer using a name variable
-name = "ADAM"
+name = "NOVEMBER"
 
 for letter in name:
     print("Give me a " + letter + "!")
