@@ -14,6 +14,8 @@ for count in range(500):
 # do a cheer using a name variable
 name = "ADAM"
 
+for letter in name:
+    print("Give me a " + letter + "!")
 
 ########################################################################
 # Task 3:
