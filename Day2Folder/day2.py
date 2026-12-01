@@ -7,6 +7,7 @@ print("hello from day2")
 
 for count in range(10):
     print("hello")
+    print("two")
 
 ########################################################################
 # Task 2:
