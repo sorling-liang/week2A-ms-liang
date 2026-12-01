@@ -5,8 +5,8 @@ print("hello from day2")
 ########################################################################
 # Task 1:
 
-for count in range(10):
-    print("hello")
+for count in range(5000):
+    print("I will not sling mud at my friend")
 
 ########################################################################
 # Task 2:
