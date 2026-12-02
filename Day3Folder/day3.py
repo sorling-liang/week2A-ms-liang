@@ -20,9 +20,8 @@ print("hello from day3")
 # print using string concatenation to make a funny sentence
 # e.g Queen Elsa commands her people to build her an ice castle
 
-sentence = input("what say you?")
-print("yo!", sentence)
-
+name = input("what is your name? ")
+title = input("what")
 ########################################################################
 # Task 2:
 
