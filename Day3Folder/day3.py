@@ -31,7 +31,7 @@ print("hello from day3")
 
 cost = 0.8 # price of one pen
 name = input("what is your name? ")
-
+n
 
 
 ########################################################################
