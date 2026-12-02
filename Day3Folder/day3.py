@@ -16,7 +16,8 @@ print("hello from day3")
 ########################################################################
 # Task 1:
 
-# ask for name, title, 
+# ask for name, title, command
+# print using string concatenation to make a funny sentence
 
 
 ########################################################################
