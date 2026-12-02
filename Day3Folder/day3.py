@@ -5,12 +5,11 @@ print("hello from day3")
 # revision
 # print for me a 3 times table from 1x3 = ??? to 12x3 = ??? using
 # a for loop and range(start, stop, step)
-counter = 1
-number = 3
-for i in range(3, 37, 3):
-    print(counter, "x", number, "=", i)
-    counter = counter + 1
-
+# counter = 1
+# number = 3
+# for i in range(3, 37, 3):
+#     print(counter, "x", number, "=", i)
+#     counter = counter + 1
 
 
 
