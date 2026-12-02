@@ -44,7 +44,8 @@ X = 5 # assign value
 print( X == 5 ) # compare value
 
 hidden = "hush hush"
-a
+answer = input("what is the secret code word? ")
+if (answer == hidden)
 
 
 ########################################################################
