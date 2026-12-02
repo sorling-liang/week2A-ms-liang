@@ -21,6 +21,7 @@ print("hello from day3")
 # e.g Queen Elsa commands her people to build her an ice castle
 
 
+
 ########################################################################
 # Task 2:
 
