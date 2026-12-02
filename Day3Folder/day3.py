@@ -29,12 +29,12 @@ print("hello from day3")
 ########################################################################
 # Task 2:
 
-cost = 0.8 # price of one pen
-name = input("what is your name? ")
-number_pens = input("how many pens do you want to buy? ")
-number_pens = int(number_pens)
-total = cost * number_pens
-print( name + " buys " + str(number_pens) +  " pens for $", total)
+# cost = 0.8 # price of one pen
+# name = input("what is your name? ")
+# number_pens = input("how many pens do you want to buy? ")
+# number_pens = int(number_pens)
+# total = cost * number_pens
+# print( name + " buys " + str(number_pens) +  " pens for $", total)
 
 
 ########################################################################
