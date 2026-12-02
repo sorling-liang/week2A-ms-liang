@@ -9,6 +9,7 @@ counter = 1
 number = 3
 for i in range(3, 37, 3):
     print(counter, "x", number, "=", i)
+    counter = counter + 1
 
 
 
