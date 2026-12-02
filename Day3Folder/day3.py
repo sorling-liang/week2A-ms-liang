@@ -31,7 +31,7 @@ print("hello from day3")
 
 number1 = input("give me a number? ")
 number2 = input("give me another number? ")
-print("the addition of these number is " + int(number1) + int(number2) )
+print("the addition of these number is " + "int(number1) + int(number2)" )
 
 
 ########################################################################
