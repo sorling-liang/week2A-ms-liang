@@ -43,7 +43,8 @@ print("hello from day3")
 X = 5 # assign value
 print( X == 5 ) # compare value
 
-hidden = ""
+hidden = "hush hush"
+a
 
 
 ########################################################################
