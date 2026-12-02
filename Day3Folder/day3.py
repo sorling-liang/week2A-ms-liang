@@ -18,6 +18,7 @@ print("hello from day3")
 
 # ask for name, title, command
 # print using string concatenation to make a funny sentence
+# e.g Queen Elsa commands her 
 
 
 ########################################################################
