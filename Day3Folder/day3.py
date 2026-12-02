@@ -24,7 +24,7 @@ name = input("what is your name? ")
 title = input("what is your title? ")
 command = input("what is your command? ")
 
-print( title + name + "commands ")
+print( title + name + " commands her peasants to " + command)
 ########################################################################
 # Task 2:
 
