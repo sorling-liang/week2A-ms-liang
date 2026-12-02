@@ -45,7 +45,8 @@ print( X == 5 ) # compare value
 
 hidden = "hush hush"
 answer = input("what is the secret code word? ")
-if (answer == hidden)
+if (answer == hidden):
+    print("please come in")
 
 
 ########################################################################
