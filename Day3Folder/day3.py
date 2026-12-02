@@ -21,7 +21,7 @@ print("hello from day3")
 # e.g Queen Elsa commands her people to build her an ice castle
 
 name = input("what is your name? ")
-title = input("what")
+title = input("what is your title? ")
 ########################################################################
 # Task 2:
 
