@@ -7,6 +7,8 @@ print("hello from day3")
 # a for loop and range(start, stop, step)
 
 
+
+
 ########################################################################
 # Task 1:
 
