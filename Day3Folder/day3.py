@@ -22,6 +22,8 @@ print("hello from day3")
 
 name = input("what is your name? ")
 title = input("what is your title? ")
+command = input("what is your command? ")
+
 ########################################################################
 # Task 2:
 
