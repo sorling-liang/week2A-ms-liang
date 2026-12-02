@@ -40,15 +40,6 @@ print("hello from day3")
 ########################################################################
 # Task 3:
 
-X = 5 # assign value
-print( X == 5 ) # compare value
-
-hidden = "hush hush"
-answer = input("what is the secret code word? ")
-if (answer == hidden):
-    print("please come in")
-else:
-    print("get lost!")
 
 ########################################################################
 # Task 4:
@@ -63,6 +54,15 @@ else:
 # Task 5:
 
 
+X = 5 # assign value
+print( X == 5 ) # compare value
+
+hidden = "hush hush"
+answer = input("what is the secret code word? ")
+if (answer == hidden):
+    print("please come in")
+else:
+    print("get lost!")
 
 ########################################################################
 # Task 6:
