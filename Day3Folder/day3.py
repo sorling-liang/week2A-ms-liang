@@ -30,6 +30,7 @@ print("hello from day3")
 # Task 2:
 
 number1 = input("give me a number? ")
+number2 = input("give me another number? ")
 
 
 
