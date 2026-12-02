@@ -20,11 +20,11 @@ print("hello from day3")
 # print using string concatenation to make a funny sentence
 # e.g Queen Elsa commands her people to build her an ice castle
 
-name = input("what is your name? ")
-title = input("what is your title? ")
-command = input("what is your command? ")
+# name = input("what is your name? ")
+# title = input("what is your title? ")
+# command = input("what is your command? ")
 
-print( title , name + " commands her peasants to " + command)
+# print( title , name + " commands her peasants to " + command)
 
 ########################################################################
 # Task 2:
